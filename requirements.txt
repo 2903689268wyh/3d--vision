@@ -1,0 +1,6 @@
+ultralytics>=8.4.115
+torch
+torchvision
+timm
+opencv-python
+numpy

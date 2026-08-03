@@ -1,0 +1,17 @@
+.ultralytics/
+__pycache__/
+*.pyc
+
+# Local large model weights
+*.pt
+*.pth
+*.safetensors
+
+# Local paper/reference files
+*.pdf
+fast_foundationstereo_2512_11130v2.txt
+
+# Keep final sample outputs in git, ignore prompt sweep intermediates by default.
+sam3_outputs/best_mask.png
+sam3_outputs/best_mask_overlay.jpg
+sam3_outputs/black_*.jpg
